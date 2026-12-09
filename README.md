@@ -18,4 +18,4 @@
 [𝗱𝗶𝘀𝗰𝗼𝗿𝗱](https://discordapp.com/users/1046712592833454090)            [𝘁𝗴](https://t.me/kunchik666)            [𝘀𝘁𝗲𝗮𝗺](https://steamcommunity.com/id/kunchik666)<br>
 
 <div align="center"><h6>sign my tg info and steam ^_^</h6>
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kunchik666.kunchik666б&left_text=𝘃𝗶𝘀𝗶𝘁𝗼𝗿𝘀&left_color=%2312121c&right_color=%237b0016&radius=7)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kunchik666.kunchik666&left_text=𝘃𝗶𝘀𝗶𝘁𝗼𝗿𝘀&left_color=%2312121c&right_color=%237b0016&radius=7)
